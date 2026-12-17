@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /secimlerim/
+
+Sitemap: https://ajour-wedding.pages.dev/sitemap.xml
