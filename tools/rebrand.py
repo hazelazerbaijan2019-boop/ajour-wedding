@@ -10,6 +10,9 @@ LOGO = json.loads((ROOT / 'tools' / 'logo.json').read_text())
 BRANDS = 'Oksana Mukha · WONA · Ricca Sposa'
 
 PAIRS = [
+    # 2026-12-18: b36 bəyənilmədi, ana səhifədə təkrar şəkil olmasın
+    ('var se=`e76.b36.e59', 'var se=`e76.b24.e59'),
+    ('{img:`b37`,t:{az:`İlk prova`', '{img:`e74`,t:{az:`İlk prova`'),  # prova kartı: toy cütü yox, salonda gəlin (2026-12-18)
     ('Gəlin və bəy Bakının köhnə binası önündə', 'Gəlin və bəy toy günündə'),
     # --- ticker trust sətirlərindən əvvəl gəlməlidir (içində eyni ifadələr var)
     ('`Luxury Atelier & Boutique`,`Own atelier`,`Multi-brand bridal house`,`Azadlig 101E`', '`Multi-brand wedding house`,`Since 2013`,`Distributor`,`%s`' % BRANDS),
